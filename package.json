@@ -1,0 +1,17 @@
+{
+  "name": "zerostar-backend",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.3.1",
+    "express": "^4.19.2",
+    "express-session": "^1.19.0",
+    "node-fetch": "^3.3.2",
+    "nodemailer": "^6.9.8"
+  }
+}
